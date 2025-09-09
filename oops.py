@@ -102,3 +102,19 @@ a = library()
 b1 = Book("Python","krish")
 a.addbook(b1)
 a.showbooks()'''
+
+
+class A:
+    def show():
+        print("Hello A")
+class B:
+    def show(A):
+        print("Hello B")
+class C:
+    def show(B):
+        print("Hello C")
+class D:
+    def show(C):
+        print("Hello D")
+obj = D()
+obj.show()
